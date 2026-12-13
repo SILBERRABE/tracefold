@@ -1,0 +1,11 @@
+[10:34:01] start tests
+[10:34:02] ERROR retry limit reached in fetch_index
+[10:34:03] ERROR retry limit reached in fetch_index
+[10:34:04] ERROR retry limit reached in fetch_index
+[10:34:05] cache rebuilt
+[10:34:06] running tests/test_config.py
+  File "config.py", line 38, in load
+KeyError: 'region'
+FAILED tests/test_config.py::test_defaults
+[10:34:10] WARNING stale cache
+1 failed, 82 passed
